@@ -1,0 +1,546 @@
+/* =========================================
+   BASI ONLINE STORE
+   Modern Professional Stylesheet
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    color:#222;
+    line-height:1.6;
+}
+
+/* ================= HEADER ================= */
+
+header{
+
+    width:100%;
+    background:#ffffff;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    box-shadow:0 6px 20px rgba(0,0,0,.08);
+
+}
+
+/* Top Header */
+
+.header-top{
+
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 0;
+
+}
+
+/* Logo */
+
+.logo-area{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.logo img{
+
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+    object-fit:cover;
+
+    border:3px solid #0d6efd;
+
+}
+
+.logo-text{
+
+    font-size:28px;
+    font-weight:700;
+    color:#0d6efd;
+
+}
+
+/* Search */
+
+.search-bar{
+
+    display:flex;
+    width:45%;
+
+}
+
+.search-bar input{
+
+    width:100%;
+    padding:15px;
+
+    border:2px solid #dce3eb;
+    border-right:none;
+
+    border-radius:50px 0 0 50px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+.search-bar button{
+
+    padding:15px 28px;
+
+    border:none;
+
+    background:#0d6efd;
+    color:#fff;
+
+    border-radius:0 50px 50px 0;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.search-bar button:hover{
+
+    background:#0b5ed7;
+
+}
+
+/* Cart */
+
+.cart-btn{
+
+    background:#198754;
+    color:#fff;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.cart-btn:hover{
+
+    background:#157347;
+    transform:translateY(-2px);
+
+}
+
+/* Navigation */
+
+nav{
+
+    background:#0d6efd;
+
+}
+
+nav ul{
+
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:center;
+
+    list-style:none;
+
+}
+
+nav ul li{
+
+    margin:0 25px;
+
+}
+
+nav ul li a{
+
+    display:block;
+
+    padding:18px 0;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:#ffd54f;
+
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+    width:90%;
+    margin:60px auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    gap:60px;
+
+}
+
+.hero img{
+
+    width:50%;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.hero-content{
+
+    width:50%;
+
+}
+
+.hero-content h1{
+
+    font-size:52px;
+
+    color:#0d6efd;
+
+    margin-bottom:20px;
+
+    line-height:1.2;
+
+}
+
+.hero-content p{
+
+    font-size:18px;
+
+    color:#555;
+
+    margin-bottom:35px;
+
+}
+
+.get-started-btn{
+
+    background:#0d6efd;
+    color:#fff;
+
+    border:none;
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    font-size:17px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(13,110,253,.35);
+
+}
+
+.get-started-btn:hover{
+
+    background:#0b5ed7;
+
+    transform:translateY(-5px);
+
+}
+
+/* ================= PRODUCTS ================= */
+
+.products-section{
+
+    width:90%;
+    margin:70px auto;
+
+}
+
+.products-section h2{
+
+    text-align:center;
+
+    font-size:40px;
+
+    color:#222;
+
+    margin-bottom:45px;
+
+}
+
+.products-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+
+    gap:35px;
+
+}
+
+/* Product Card */
+
+.product-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.product-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.15);
+
+}
+
+.product-image{
+
+    width:100%;
+    height:280px;
+
+    object-fit:cover;
+
+}
+
+.product-info{
+
+    padding:22px;
+
+}
+
+.product-info h3{
+
+    font-size:20px;
+
+    margin-bottom:12px;
+
+    color:#222;
+
+}
+
+.product-info p{
+
+    color:#666;
+
+    font-size:14px;
+
+    margin-bottom:20px;
+
+    height:95px;
+
+    overflow:hidden;
+
+}
+
+.product-price{
+
+    display:block;
+
+    font-size:24px;
+
+    color:#0d6efd;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.add-to-cart{
+
+    width:100%;
+
+    border:none;
+
+    background:#198754;
+
+    color:#fff;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.add-to-cart:hover{
+
+    background:#157347;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    margin-top:80px;
+
+    background:#1f2937;
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:28px;
+
+    font-size:15px;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+.header-top{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.search-bar{
+
+    width:100%;
+
+}
+
+.hero{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.hero img{
+
+    width:100%;
+
+}
+
+.hero-content{
+
+    width:100%;
+
+}
+
+.hero-content h1{
+
+    font-size:40px;
+
+}
+
+}
+
+@media(max-width:700px){
+
+.logo-text{
+
+    font-size:22px;
+
+}
+
+nav ul{
+
+    flex-wrap:wrap;
+
+}
+
+nav ul li{
+
+    margin:0 15px;
+
+}
+
+.hero-content h1{
+
+    font-size:32px;
+
+}
+
+.products-section h2{
+
+    font-size:32px;
+
+}
+
+.search-bar{
+
+    flex-direction:column;
+
+}
+
+.search-bar input{
+
+    border-radius:50px;
+    border-right:2px solid #dce3eb;
+    margin-bottom:10px;
+
+}
+
+.search-bar button{
+
+    border-radius:50px;
+
+}
+
+}
